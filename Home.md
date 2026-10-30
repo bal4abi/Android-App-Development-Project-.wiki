@@ -16,6 +16,8 @@ Students and employees often have several responsibilities to manage, making it 
 
 * Add tasks and set due dates
 
+* Set a priority level for tasks
+
 * View upcoming and unfinished tasks
 
 * Mark tasks as completed or delete them
