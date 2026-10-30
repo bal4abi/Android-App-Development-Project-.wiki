@@ -6,7 +6,7 @@ This Wiki will be used to document my progress throughout COM 437 (Android App D
 
 **Status**
 
-Planning stage as of October 2026. This page outlines my initial plans and may be updated as the project progresses.
+Planning stage as of October 2026. This page outlines my initial plans and may be changed as I learn more.
 
 **The Problem to Solve**
 
@@ -55,7 +55,3 @@ Cost: Consider whether additional tools or cloud services are worth the expense.
 Compatibility: Test how the app works on different Android devices.
 
 Ease of use: Keep the layout simple so users can easily find and manage their tasks.
-
-**Progress Log**
-
-October 29, 2026: Created the GitHub repository and Wiki. Started planning the app and identifying possible features and development tools.
