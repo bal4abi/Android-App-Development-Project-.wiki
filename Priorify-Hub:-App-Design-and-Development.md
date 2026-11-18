@@ -1,10 +1,10 @@
-## 1. Project Overview
+##  Project Overview
 
 Priorify Hub is an Android task management app designed to help students and working adults organize their responsibilities by priority and due date. The goal is to provide a simple interface that makes managing daily tasks easier.
 
 This Wiki explains the main steps involved in planning an application's design and how these concepts are applied to Priorify Hub.
 
-## 2. Step 1: Apply App Design Principles
+##  Step 1: Apply App Design Principles
 
 Before developing an app, it is important to consider usability, accessibility, and consistency. Babich (2018) explains that familiar design patterns make applications easier to understand because users already know how common features work.
 
@@ -21,7 +21,7 @@ Priorify Hub uses familiar buttons, checkboxes, and navigation icons. Tasks are 
 
 The app's design includes two main screens to keep its features organized and easy to navigate.
 
-## 3. Step 2: Understand Users and Plan Interactions
+##  Step 2: Understand Users and Plan Interactions
 
 Before designing the interface, developers should identify who will use the app and what they need from it. Google (n.d.-c) explains that understanding different types of users helps developers avoid designing an application based only on their own preferences.
 
@@ -37,7 +37,7 @@ For Priorify Hub, this involves:
 
 Although Priorify Hub does not use voice interaction, these principles can still help make its interface easier to understand.
 
-## 4. Step 3: Follow a Development and Testing Process
+##  Step 3: Follow a Development and Testing Process
 
 Google's Interactive Canvas walkthrough demonstrates how user input, interface design, and application functionality work together. It also shows the importance of testing during development (Google, n.d.-b).
 
@@ -57,7 +57,7 @@ The development process includes connecting the task fields, priority selections
 
 Google's walkthrough focuses on Interactive Canvas rather than standard Android development, but it provides a useful example of planning, building, and testing an interactive application.
 
-## 5. Step 4: Consider Infrastructure and Reliability
+##  Step 4: Consider Infrastructure and Reliability
 
 App development also involves planning how the application will store information and continue working reliably. Aravamudhan (2020) explains that infrastructure should consider security, monitoring, continuous improvement, and failure recovery.
 
@@ -65,7 +65,7 @@ When planning an app, developers should consider how to protect user information
 
 For Priorify Hub, these considerations are important because users need reliable access to their tasks and due dates. As development continues, protecting stored information and preventing data loss will be important parts of the app's design.
 
-## 6. Step 5: Create and Review Wireframes
+##  Step 5: Create and Review Wireframes
 
 Wireframes provide a visual outline of an application's layout before development begins. They help developers organize features and identify possible navigation problems.
 
