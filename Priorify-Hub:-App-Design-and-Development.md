@@ -1,11 +1,8 @@
-
-# Priorify Hub: App Design and Development
-
-## 1. Project Overview
+##  Project Overview
 
 Priorify Hub is an Android task management app designed to help students and working adults organize their responsibilities by priority and due date. The goal is to provide a simple interface that makes managing daily tasks easier.
 
-## 2. Applying App Design Concepts
+##  Applying App Design Concepts
 
 Good app design focuses on usability, accessibility, and consistency. Babich (2018) explains that familiar design patterns make applications easier to understand because users already know how common features work.
 
@@ -13,7 +10,7 @@ Priorify Hub uses familiar buttons, checkboxes, and navigation icons. Tasks are 
 
 Google (n.d.-a) recommends keeping interfaces organized and responsive to reduce cognitive load. Priorify Hub uses two main screens to keep its features simple and easy to navigate.
 
-## 3. Understanding Users and Conversation Design
+##  Understanding Users and Conversation Design
 
 Google (n.d.-c) explains that understanding different types of users helps developers design applications around their needs rather than personal preferences. Priorify Hub is designed for students managing assignments and working adults organizing their responsibilities.
 
@@ -31,23 +28,25 @@ Google's conversation design guidelines also cover several important topics and 
 
 Although Priorify Hub does not use voice interaction, these concepts help guide how users interact with its interface.
 
-## 4. Applying Google's Interactive Canvas Walkthrough
+##  Applying Google's Interactive Canvas Walkthrough
 
 Google's Interactive Canvas walkthrough demonstrates how an application connects user input, interface design, and functionality. It also emphasizes testing an application throughout development (Google, n.d.-b).
 
 Although Priorify Hub is developed using Android Studio and Java, the same general development concepts apply. I began by planning the app's features and creating wireframes before coding. The next steps involve connecting the interface to task management functions and testing whether users can add tasks, select priorities, and navigate between screens.
 
-## 5. Infrastructure and Reliability
+##  Infrastructure and Reliability
 
 Aravamudhan (2020) explains that application infrastructure should consider security, monitoring, continuous improvement, and failure recovery. For Priorify Hub, this means planning ways to protect task information, prevent data loss, and keep the application working reliably.
 
-## 6. Priorify Hub Wireframes
+##  Priorify Hub Wireframes
 
 I created two wireframes to plan the layout and navigation of Priorify Hub.
 
 ### Main Task Management Screen
 
-![Priorify Hub Main Screen](main-screen.png)
+![alt](url)
+<img width="613" height="731" alt="image" src="https://github.com/user-attachments/assets/081198ca-501c-4ef0-9ad2-d8598323cbe5" />
+
 
 The main screen allows users to enter tasks, select a priority level, and choose a due date. Tasks are organized under color-coded priority headings, and checkboxes allow users to mark tasks as completed.
 
