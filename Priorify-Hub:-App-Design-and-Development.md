@@ -1,65 +1,99 @@
-##  Project Overview
+## 1. Project Overview
 
 Priorify Hub is an Android task management app designed to help students and working adults organize their responsibilities by priority and due date. The goal is to provide a simple interface that makes managing daily tasks easier.
 
-##  Applying App Design Concepts
+This Wiki explains the main steps involved in planning an application's design and how these concepts are applied to Priorify Hub.
 
-Good app design focuses on usability, accessibility, and consistency. Babich (2018) explains that familiar design patterns make applications easier to understand because users already know how common features work.
+## 2. Step 1: Apply App Design Principles
 
-Priorify Hub uses familiar buttons, checkboxes, and navigation icons. Tasks are organized into red, yellow, and green priority sections, with text labels to make each level easy to identify. The layout also uses dark text on light backgrounds to improve readability.
+Before developing an app, it is important to consider usability, accessibility, and consistency. Babich (2018) explains that familiar design patterns make applications easier to understand because users already know how common features work.
 
-Google (n.d.-a) recommends keeping interfaces organized and responsive to reduce cognitive load. Priorify Hub uses two main screens to keep its features simple and easy to navigate.
+When planning an interface, developers should consider the following:
 
-##  Understanding Users and Conversation Design
+- **Navigation:** Use familiar buttons and icons so users can easily move through the app.
+- **Visual design:** Choose colors and fonts that make information easy to read.
+- **Accessibility:** Use appropriate contrast and text labels so users do not have to rely on color alone.
+- **Organization:** Keep screens simple to reduce cognitive load (Google, n.d.-a).
 
-Google (n.d.-c) explains that understanding different types of users helps developers design applications around their needs rather than personal preferences. Priorify Hub is designed for students managing assignments and working adults organizing their responsibilities.
+### Applying These Concepts to Priorify Hub
 
-Google's conversation design guidelines also cover several important topics and their roles in app design:
+Priorify Hub uses familiar buttons, checkboxes, and navigation icons. Tasks are organized into red, yellow, and green priority sections, with text labels to identify each level. Dark text on light backgrounds also helps improve readability.
 
-| Topic | Role in Priorify Hub |
-|---|---|
-| User requirements and personas | Identify the needs of students and working adults |
-| System persona and language | Keep labels and instructions simple and consistent |
-| Conversation flow | Plan how users move between screens |
-| Conversational components | Use clear prompts, confirmations, and feedback |
-| Error handling | Help users correct mistakes when entering tasks |
-| Visual components and devices | Keep information readable on different screen sizes |
-| Testing and improvement | Identify navigation and usability problems |
+The app's design includes two main screens to keep its features organized and easy to navigate.
 
-Although Priorify Hub does not use voice interaction, these concepts help guide how users interact with its interface.
+## 3. Step 2: Understand Users and Plan Interactions
 
-##  Applying Google's Interactive Canvas Walkthrough
+Before designing the interface, developers should identify who will use the app and what they need from it. Google (n.d.-c) explains that understanding different types of users helps developers avoid designing an application based only on their own preferences.
 
-Google's Interactive Canvas walkthrough demonstrates how an application connects user input, interface design, and functionality. It also emphasizes testing an application throughout development (Google, n.d.-b).
+Google's conversation design guidelines cover topics such as user personas, conversation flow, language, prompts, visual components, error handling, and testing. These concepts help developers plan how users will interact with an application and how it should respond to their actions.
 
-Although Priorify Hub is developed using Android Studio and Java, the same general development concepts apply. I began by planning the app's features and creating wireframes before coding. The next steps involve connecting the interface to task management functions and testing whether users can add tasks, select priorities, and navigate between screens.
+For Priorify Hub, this involves:
 
-##  Infrastructure and Reliability
+- **Identifying users:** Students managing assignments and working adults organizing responsibilities.
+- **Planning navigation:** Making it easy to move between the task management and calendar screens.
+- **Using clear instructions:** Keeping labels and buttons simple and consistent.
+- **Handling errors:** Planning how the app responds when a user tries to add a task without entering a name.
+- **Testing interactions:** Checking that buttons, task entry, and navigation work as intended.
 
-Aravamudhan (2020) explains that application infrastructure should consider security, monitoring, continuous improvement, and failure recovery. For Priorify Hub, this means planning ways to protect task information, prevent data loss, and keep the application working reliably.
+Although Priorify Hub does not use voice interaction, these principles can still help make its interface easier to understand.
 
-##  Priorify Hub Wireframes
+## 4. Step 3: Follow a Development and Testing Process
 
-I created two wireframes to plan the layout and navigation of Priorify Hub.
+Google's Interactive Canvas walkthrough demonstrates how user input, interface design, and application functionality work together. It also shows the importance of testing during development (Google, n.d.-b).
+
+The same general process can be applied when developing an Android application:
+
+1. **Plan the application:** Identify its purpose, users, and main features.
+2. **Create a wireframe:** Sketch the layout and decide where buttons, fields, and navigation elements will go.
+3. **Build the interface:** Use development tools to create the planned screens.
+4. **Connect functionality:** Make sure the interface responds correctly to user actions.
+5. **Test and improve:** Check for errors and make changes when needed.
+
+### Applying This Process to Priorify Hub
+
+The development process for Priorify Hub began with identifying the app's main features and creating wireframes before coding. The application is being developed in Android Studio using Java.
+
+The development process includes connecting the task fields, priority selections, checkboxes, and calendar features to their intended functions.
+
+Google's walkthrough focuses on Interactive Canvas rather than standard Android development, but it provides a useful example of planning, building, and testing an interactive application.
+
+## 5. Step 4: Consider Infrastructure and Reliability
+
+App development also involves planning how the application will store information and continue working reliably. Aravamudhan (2020) explains that infrastructure should consider security, monitoring, continuous improvement, and failure recovery.
+
+When planning an app, developers should consider how to protect user information, prevent data loss, and identify problems that could affect performance.
+
+For Priorify Hub, these considerations are important because users need reliable access to their tasks and due dates. As development continues, protecting stored information and preventing data loss will be important parts of the app's design.
+
+## 6. Step 5: Create and Review Wireframes
+
+Wireframes provide a visual outline of an application's layout before development begins. They help developers organize features and identify possible navigation problems.
+
+Two wireframes were created to plan the layout and navigation of Priorify Hub.
 
 ### Main Task Management Screen
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/081198ca-501c-4ef0-9ad2-d8598323cbe5" />
-
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/02d06ce4-a7ed-4a06-805c-7bdd837dae3a" />
 
 The main screen allows users to enter tasks, select a priority level, and choose a due date. Tasks are organized under color-coded priority headings, and checkboxes allow users to mark tasks as completed.
 
+This design keeps the main task management features together so users can access them without moving through multiple screens.
+
 ### Calendar Screen
 
-<img width="400" height="500" alt="Priorify Screen 2" src="https://github.com/user-attachments/assets/5ba45ee4-d6d6-4092-b8cf-3fd735855566" />
+<img width="200" height="300" alt="Priorify Screen 2" src="https://github.com/user-attachments/assets/a26770c3-62ce-475d-83a1-81d906865f35" />
 
-The calendar screen provides a separate view for reviewing tasks and their due dates. It uses the same colors and headings as the main screen to maintain consistency. A back arrow allows users to return to the task management screen.
+The calendar screen provides a separate view for reviewing tasks and their due dates. It uses the same colors and headings as the main screen to maintain consistency.
 
-These wireframes helped me organize the interface and decide how users would navigate the application before beginning development.
+A back arrow allows users to return to the task management screen.
+
+Reviewing these wireframes helps identify where important features should be placed and how users will navigate between screens.
 
 ## Conclusion
 
-Understanding app design helps developers create applications that are easy to use and meet users' needs. Applying these concepts to Priorify Hub helped me plan a simple interface while considering accessibility, navigation, and future improvements.
+Understanding app design helps developers create applications that are easy to use and meet users' needs. Following a design process that includes planning, wireframing, development, and testing helps identify problems early and improve the user experience.
+
+For Priorify Hub, these steps provide a foundation for a simple interface while considering accessibility, navigation, and reliability.
 
 ## References
 
