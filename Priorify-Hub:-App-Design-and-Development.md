@@ -73,7 +73,7 @@ Two wireframes were created to plan the layout and navigation of Priorify Hub.
 
 ### Main Task Management Screen
 
-<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/02d06ce4-a7ed-4a06-805c-7bdd837dae3a" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/02d06ce4-a7ed-4a06-805c-7bdd837dae3a" />
 
 The main screen allows users to enter tasks, select a priority level, and choose a due date. Tasks are organized under color-coded priority headings, and checkboxes allow users to mark tasks as completed.
 
@@ -81,7 +81,7 @@ This design keeps the main task management features together so users can access
 
 ### Calendar Screen
 
-<img width="200" height="300" alt="Priorify Screen 2" src="https://github.com/user-attachments/assets/a26770c3-62ce-475d-83a1-81d906865f35" />
+<img width="300" height="300" alt="Priorify Screen 2" src="https://github.com/user-attachments/assets/a26770c3-62ce-475d-83a1-81d906865f35" />
 
 The calendar screen provides a separate view for reviewing tasks and their due dates. It uses the same colors and headings as the main screen to maintain consistency.
 
