@@ -1,6 +1,3 @@
-
-# Priorify Hub: Database Design and SQLite
-
 ## Introduction
 
 The App Design and Development Wiki explains how Priorify Hub is planned and how its interface is designed. This guide focuses on the database planned for the application and how SQLite will be used to store task information. A database gives an application a place to keep information so it is still available after the application closes. For Priorify Hub, this means users will be able to save their tasks and return to them later without having to enter everything again.
