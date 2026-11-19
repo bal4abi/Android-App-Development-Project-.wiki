@@ -1,56 +1,43 @@
+
+# Priorify Hub: Database Design and SQLite
+
 ## Introduction
 
-While the App Design and Development Wiki focuses on the application's interface and development process, this guide focuses on how Priorify Hub organizes and stores task information using SQLite.
+The App Design and Development Wiki explains how Priorify Hub is planned and how its interface is designed. This guide focuses on the database planned for the application and how SQLite will be used to store task information. A database gives an application a place to keep information so it is still available after the application closes. For Priorify Hub, this means users will be able to save their tasks and return to them later without having to enter everything again.
 
-Databases allow applications to save, organize, retrieve, and manage information. Understanding how databases work helps developers choose an appropriate storage method and design applications that can manage information reliably.
-
-This guide introduces basic database concepts, explains why SQLite is suitable for Priorify Hub, and demonstrates common SQL commands used to manage task information.
+This guide introduces the basics of database design and explains why SQLite is a suitable option for Priorify Hub. It also demonstrates how SQL commands could be used to create a table and manage the task information stored in the application.
 
 ## Step 1: Understand the Purpose of a Database
 
-Applications often need to store information so users can access it again later. Without a database or another form of persistent storage, information entered into an application may be lost when the application closes.
+Most applications need a way to remember information entered by the user. For example, a task management application needs to keep track of tasks even after someone closes the app. Without persistent storage, users could lose information when they leave the application. A database helps prevent this by keeping information saved so it can be accessed again.
 
-A database provides an organized way to store and retrieve information. For example, a task management application needs to remember task titles, due dates, priority levels, and completion status.
-
-For Priorify Hub, a database allows users to save their tasks and access them when they reopen the application. It also makes it possible to update or remove task information when needed.
+For Priorify Hub, the database will store task details such as titles, due dates, and priority levels. It will also keep track of whether a task has been completed so users can return to their task list without starting over each time they open the application.
 
 ## Step 2: Choose a Database for Android
 
-Choosing a database involves considering factors such as storage requirements, performance, security, and whether the application needs internet access.
+When choosing a database, developers need to consider what the application requires and how the stored information will be accessed. SQLite is a lightweight database that Android applications can use to store information directly on a device. It does not require a separate database server or an internet connection to work.
 
-SQLite is a lightweight database that allows Android applications to store information directly on a device. Unlike databases that require a separate server, SQLite works locally within the application.
-
-SQLite is appropriate for Priorify Hub because the application is designed to manage personal tasks without requiring an internet connection. It also provides the basic database operations needed to add, retrieve, update, and delete task records.
+SQLite is a good choice for Priorify Hub because the application is intended to work as a simple task manager. Users should be able to save and manage their tasks even when they are offline. SQLite also supports the database operations needed for the application, including adding new tasks and changing or removing existing ones.
 
 ## Step 3: Understand Database Structure
 
-A relational database organizes information into tables. Each table contains rows and columns that help keep related information organized.
+A relational database organizes information into tables. Each table has columns that describe the information being stored and rows that represent individual records. For example, a task table could have separate columns for the task title, due date, and priority level. Each row would represent a different task.
 
-Here are some basic database terms:
+Here are some common database terms:
 
-- **Database:** A collection of organized information.
-- **Table:** A structure used to store related information.
-- **Row:** A single record in a table.
-- **Column:** A category of information stored in a table.
-- **Primary Key:** A unique identifier assigned to each record.
+- **Database:** A collection of related information.
+- **Table:** A structure that holds information about a particular subject.
+- **Row:** One record within a table.
+- **Column:** A field that describes a specific type of information.
+- **Primary Key:** A unique value used to identify each record.
 
-Understanding these terms makes it easier to design a database and work with SQL commands.
+Understanding these terms makes it easier to see how information is arranged before creating a database.
 
 ## Step 4: Design the Priorify Hub Database
 
-Before creating a database table, developers need to identify what information the application needs to store.
+Before creating a table, developers need to decide what information the application will need to save. Since Priorify Hub is a task management application, its database will need to account for the details users enter when creating a task. The proposed tasks table will include columns for the task ID, title, due date, priority level, and completion status.
 
-Priorify Hub uses task information to help users organize their responsibilities. A basic task table can include the following columns:
-
-| Column | Description |
-|---|---|
-| id | Unique identifier for each task |
-| title | Name or description of the task |
-| due_date | Date the task is due |
-| priority | Task priority (High, Medium, or Low) |
-| completed | Indicates whether the task is complete |
-
-**Example: Priorify Hub Tasks Table**
+**Example: Proposed Priorify Hub Tasks Table**
 
 | ID | Task | Due Date | Priority | Completed |
 |---|---|---|---|---|
@@ -58,15 +45,11 @@ Priorify Hub uses task information to help users organize their responsibilities
 | 2 | Buy groceries | 2026-11-26 | Low | 0 |
 | 3 | Study for exam | 2026-11-28 | Medium | 1 |
 
-In this example, the completed column uses 0 to represent an incomplete task and 1 to represent a completed task.
-
-This structure provides a simple way to organize the information needed by Priorify Hub.
+In this example, the completed column uses 0 for an unfinished task and 1 for a completed task. Each task has its own ID, which will help the application identify individual records when information needs to be changed or removed.
 
 ## Step 5: Create a SQLite Table
 
-SQLite uses SQL (Structured Query Language) to create and manage database tables.
-
-The following SQL statement creates a table named `tasks`:
+SQLite uses SQL (Structured Query Language) to work with database tables. One of the first steps in implementing the planned database will be creating a table that defines what information will be stored. The following SQL statement demonstrates how a table named `tasks` could be created:
 
 ```sql
 CREATE TABLE tasks (
@@ -78,22 +61,22 @@ CREATE TABLE tasks (
 );
 ```
 
-Each column has a data type that determines what kind of information it stores.
+Each column has a data type that determines what kind of information it holds.
 
-- `INTEGER` stores whole numbers.
-- `TEXT` stores text information.
-- `PRIMARY KEY` identifies each record uniquely.
-- `AUTOINCREMENT` automatically generates a new ID when a record is added.
+- `INTEGER` is used for whole numbers.
+- `TEXT` is used for text information.
+- `PRIMARY KEY` makes the ID unique for each record.
+- `AUTOINCREMENT` automatically assigns a new ID when another task is added.
 
-The table provides a structure for storing task information in the Priorify Hub database.
+Once implemented, this table will provide a structure for storing the task information entered into Priorify Hub.
 
 ## Step 6: Add and Retrieve Records
 
-After creating a table, information can be added and retrieved using SQL commands.
+After creating a table, the next step will be adding information to it. SQL has commands that allow developers to enter new records and retrieve information that has already been saved.
 
 ### Add a Task
 
-The `INSERT INTO` command adds a new record to a table.
+The `INSERT INTO` command adds a new record to a table. The following example demonstrates how a new task could be added to the Priorify Hub database:
 
 ```sql
 INSERT INTO tasks
@@ -102,36 +85,32 @@ VALUES
 ('Finish assignment', '2026-11-25', 'High', 0);
 ```
 
-This command adds a new task with a title, due date, priority level, and incomplete status.
+This example adds a task with a title, due date, and high priority. The completed value is set to 0 because the task has not been finished.
 
 ### Retrieve Saved Tasks
 
-The `SELECT` command retrieves information from a database.
+The `SELECT` command retrieves information from a database. The following statement would display all records saved in the tasks table:
 
 ```sql
 SELECT * FROM tasks;
 ```
 
-This command displays all records stored in the tasks table.
-
-Developers can also retrieve specific information by selecting individual columns or using conditions.
-
-For example:
+Developers can also use `SELECT` to find tasks that meet a specific condition. For example, the following command would display only the tasks assigned a high priority:
 
 ```sql
 SELECT * FROM tasks
 WHERE priority = 'High';
 ```
 
-This command retrieves only tasks with a high priority level.
+This type of query could help Priorify Hub display tasks based on their assigned priority level.
 
 ## Step 7: Update and Delete Records
 
-Database information may need to be changed or removed as users manage their tasks.
+Users may need to make changes to their tasks after saving them. SQL provides commands for updating existing records or removing information that is no longer needed. These operations would allow Priorify Hub to reflect changes users make to their task lists.
 
 ### Update a Task
 
-The `UPDATE` command changes information in an existing record.
+The `UPDATE` command changes information in an existing record. For example, the following statement demonstrates how the completion status of a task with an ID of 1 could be changed:
 
 ```sql
 UPDATE tasks
@@ -139,44 +118,40 @@ SET completed = 1
 WHERE id = 1;
 ```
 
-This command changes the completion status of the task with an ID of 1.
+The value changes from 0 to 1, indicating that the task has been completed.
 
 ### Delete a Task
 
-The `DELETE` command removes a record from a table.
+The `DELETE` command removes a record from a table. The following statement demonstrates how a task with an ID of 1 could be removed:
 
 ```sql
 DELETE FROM tasks
 WHERE id = 1;
 ```
 
-This command removes the task with an ID of 1.
-
-The `WHERE` condition identifies which record should be changed or removed. Without it, an update or delete operation could affect every record in the table.
+The `WHERE` condition is important because it identifies which record should be changed or removed. Without it, an update or delete command could affect every record in the table.
 
 ## Step 8: Test Database Operations
 
-Testing helps developers determine whether a database is storing and retrieving information correctly.
+After the database is implemented, testing will help determine whether it works as expected. Testing can identify problems before they affect the application's users. For Priorify Hub, the planned tests will focus on making sure tasks remain saved and that changes made by users are reflected correctly.
 
-For Priorify Hub, basic database tests include:
+Some basic database tests will include:
 
-- Add a new task and verify that it appears in the task list.
-- Close and reopen the application to check whether the task remains saved.
-- Change a task's priority and verify that the update is stored.
+- Add a new task and check whether it appears in the task list.
+- Close and reopen the application to see if the task is still saved.
+- Change a task's priority and check whether the new value is stored.
 - Mark a task as complete and verify that its completion status changes.
-- Delete a task and verify that it no longer appears in the database.
+- Delete a task and check whether it has been removed.
 
-These tests help identify problems with database operations and confirm that information is being handled as expected.
+These tests will help confirm that the application can save changes and retrieve the correct information when needed.
 
 ## Step 9: Understand Database Security and Digital Forensics
 
-Databases can contain information that helps investigators understand activity within an application. Stored records and available timestamps may provide useful evidence during digital investigations.
+Database security is another part of application development that should not be overlooked. Information stored on a device may contain details that users do not want others to access. Android provides private application storage, which helps prevent other applications from accessing an app's internal files. However, developers may need additional security measures depending on the type of information being stored.
 
-Digital forensics involves collecting and examining digital information to understand events or investigate potential incidents. For example, examining an application's database may help investigators identify stored information and determine how an application was being used (Grover, 2013).
+Databases can also be useful during digital investigations. Digital forensics involves examining information stored on electronic devices to better understand what happened. For example, an application's database may contain records that help investigators understand how the application was used (Grover, 2013).
 
-Developers should also consider how information is protected. Android provides private application storage that helps prevent other applications from accessing internal files. However, additional security measures may be necessary depending on the type of information being stored.
-
-For Priorify Hub, protecting users' personal and work-related tasks is an important consideration. Although task information may not always be highly sensitive, it can still contain details about users' schedules and responsibilities.
+For Priorify Hub, task information may include personal schedules or work-related responsibilities. Even though the application is not expected to store highly sensitive information, protecting user data will still be considered when designing its database.
 
 ## References
 
