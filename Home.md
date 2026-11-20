@@ -57,3 +57,7 @@ Cost: Consider whether additional tools or cloud services are worth the expense.
 Compatibility: Test how the app works on different Android devices.
 
 Ease of use: Keep the layout simple so users can easily find and manage their tasks.
+
+**Development Update (November 20, 2026)**
+
+The project has progressed from the initial planning stage to Android Studio development. The app is now named Priorify Hub. Hand-drawn and Justinmind wireframes have been created, and the main task list screen has been built using Java. Tasks can currently be saved and loaded using SharedPreferences with JSON. The storage approach included SQLite, but I am considering SharedPreferences as an alternative.
