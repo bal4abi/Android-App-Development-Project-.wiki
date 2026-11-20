@@ -32,7 +32,9 @@ Understanding these terms makes it easier to see how information is arranged bef
 
 ## Step 4: Design the Priorify Hub Database
 
-Before creating a table, developers need to decide what information the application will need to save. Since Priorify Hub is a task management application, its database will need to account for the details users enter when creating a task. The proposed tasks table will include columns for the task ID, title, due date, priority level, and completion status.
+Before creating a table, developers need to decide what information the application will need to save. Since Priorify Hub is a task management application, its database will need to account for the details users enter when creating a task. The proposed `tasks` table will include columns for the task ID, title, due date, priority level, and completion status.
+
+The wireframes created in the earlier App Design and Development Wiki pages also help guide the database design. The task list, add-task form, and calendar view show what information Priorify Hub will need to collect or display. Details such as the task title, due date, priority level, and completion status will become columns in the proposed database table. Since the task list and calendar are intended to display the same tasks, they can use the same `tasks` table rather than storing duplicate information.
 
 **Example: Proposed Priorify Hub Tasks Table**
 
@@ -42,7 +44,7 @@ Before creating a table, developers need to decide what information the applicat
 | 2 | Buy groceries | 2026-11-26 | Low | 0 |
 | 3 | Study for exam | 2026-11-28 | Medium | 1 |
 
-In this example, the completed column uses 0 for an unfinished task and 1 for a completed task. Each task has its own ID, which will help the application identify individual records when information needs to be changed or removed.
+In this example, the completed column uses `0` for an unfinished task and `1` for a completed task. Each task has its own ID, which will help the application identify individual records when information needs to be changed or removed.
 
 ## Step 5: Create a SQLite Table
 
