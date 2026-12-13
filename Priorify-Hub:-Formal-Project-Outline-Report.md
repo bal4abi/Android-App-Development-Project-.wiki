@@ -1,6 +1,3 @@
-
-# Priorify Hub: Formal Project Outline Report
-
 ## 1. Project Description
 
 Priorify Hub is an Android application created to help students and employees keep track of their tasks, due dates, and priorities. The idea behind the app was to provide a more organized way to manage everyday responsibilities instead of having everything written down in the Notes app on a phone.
